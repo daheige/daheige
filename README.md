@@ -4,6 +4,8 @@
 - Currently engaged in Go/Rust system programming, architecture design, microservices, ddd, etc.
 - The author of the book "Rust Practical Project Development"
 
+For more information, please visit https://www.geekrust.com/about
+
 ### Favorite
 
   Like listening to music, reading, Chinese chess.
@@ -22,6 +24,9 @@
 - https://crates.io/crates/gen-table
 - https://crates.io/crates/rcron
 - https://crates.io/crates/rs-broker
+
+### Rust Online Learning Platform
+- https://www.geekrust.com
 
 ### Rust books
 - https://github.com/daheige/rust-in-action
